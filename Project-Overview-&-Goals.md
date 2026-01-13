@@ -6,7 +6,7 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 
 ## One-page summary
 ### Problem
-- TBD
+Many classic games of the early 2000s through the mid 2010s still have loyal and active communities, however; official support and infrastructure for these games has ended. This has forced players to rely on fragmented and often unreliable third-party solutions to coordinate gameplay, communication, and coordination. Community Discords, makeshift lobbies, and peer-to-peer voice have become the primary tools, leading to an inconsistent and disjointed experience for all players.
 
 ### Who benefits
 - TBD
