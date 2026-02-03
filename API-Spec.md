@@ -11,7 +11,7 @@ Define endpoints/contracts and provide example requests/responses.
 - Prod: TBD
 
 ## Authentication
-- TBD
+- /api/OAuth/token
 
 ## Endpoints
 ### `GET /tbd`
