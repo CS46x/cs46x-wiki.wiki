@@ -18,9 +18,26 @@ Many classic games of the early 2000s through the mid 2010s still have loyal and
 - Modders and community hosts who want a simple, centralized coordination tool
 
 ### What success looks like
-- TBD
+- Users can create an account or join the platform
+
+- Users can join a game lobby (e.g., “Quake 1 Lobby”)
+
+- Users can send and receive public text messages in a lobby
+
+- Users can direct message another user
+
+- Users can create or join a sub-room within a lobby for a match
+
+- Users can communicate via voice chat inside a sub-room
+
+- Multiple users can interact simultaneously without crashes or major latency
 
 ## Short demo checklist
-- [ ] TBD
-- [ ] TBD
-- [ ] TBD
+- [X] Account Registration
+- [X] Account Login
+- [ ] Join Lobby
+- [ ] Create Room
+- [ ] Text chat in Lobby or Rooms
+- [ ] Voice chat in Room
+- [ ] Manage friends list
+- [ ] Send direct message
