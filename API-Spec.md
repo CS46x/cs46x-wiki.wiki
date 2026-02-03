@@ -11,7 +11,9 @@ Define endpoints/contracts and provide example requests/responses.
 - Prod: TBD
 
 ## Authentication
-- /api/OAuth/token
+Generates a JWT used to authenticate and authorize access.
+
+`POST /api/OAuth/token`
 
 ## Endpoints
 ### `GET /tbd`
