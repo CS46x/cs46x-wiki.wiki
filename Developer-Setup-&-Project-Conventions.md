@@ -12,16 +12,15 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 5. Run tests
 
 ## Prerequisites
-- Runtime(s): TBD
-- Package manager(s): TBD
-- Database(s): TBD
-- Tooling (Docker/Make/etc.): TBD
+- Runtime(s): .NET 8.0 SDK, Node 20+
+- Package manager(s): Nuget and NPM
+- Database(s): MySQL
+- Tooling (Docker/Make/etc.): Docker, Visual Studio, VSCode
 
-## Clone and setup
+## Clone and setup backend
 ```bash
-git clone TBD
-cd TBD
-TBD
+git clone https://github.com/CS46x/cs46x-realtime-service.git
+cd cs46x-realtime-service
 ```
 
 ## Environment variables
@@ -38,11 +37,5 @@ TBD
 ```
 
 ## Repo layout (conventions)
-- `/src`: TBD
-- `/docs`: TBD
-- `/scripts`: TBD
-- `/infra`: TBD
-
-## Wiki editing workflow (optional but recommended)
-- Decide whether edits happen in GitHub UI or via a local git workflow.
-- If using git locally, clone the wiki repo and push changes to the default branch to publish.
+- `/cs46x.realtime.api`: Contains source code for .NET backend application.
+- `/infrastructure`: Contains AWS CDK (TypeScript) stacks for deploying infrastructure.
