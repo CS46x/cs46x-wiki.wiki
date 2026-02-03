@@ -15,6 +15,22 @@ Generates a JWT used to authenticate and authorize access.
 
 `POST /api/OAuth/token`
 
+### Login Payload
+```
+{
+    "username":"your_username",
+    "password":"your_password"}
+```
+
+### Successful Login
+```
+{
+    "expires_In": "2026-02-10T18:26:42.576406Z",
+    "token_Type": "bearer",
+    "access_Token": "valid_access_token"
+}
+```
+
 ## Endpoints
 ### `GET /tbd`
 - Purpose: TBD
