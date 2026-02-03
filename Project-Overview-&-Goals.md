@@ -9,7 +9,13 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 Many classic games of the early 2000s through the mid 2010s still have loyal and active communities, however; official support and infrastructure for these games has ended. This has forced players to rely on fragmented and often unreliable third-party solutions to coordinate gameplay, communication, and coordination. Community Discords, makeshift lobbies, and peer-to-peer voice have become the primary tools, leading to an inconsistent and disjointed experience for all players.
 
 ### Who benefits
-- TBD
+- Players of classic PC FPS games (e.g., Quake 1) who want an easier way to find matches and communicate
+
+- Small gaming communities and clans that need structured lobbies and sub-rooms
+
+- New players interested in older games but discouraged by outdated or confusing setup processes
+
+- Modders and community hosts who want a simple, centralized coordination tool
 
 ### What success looks like
 - TBD
