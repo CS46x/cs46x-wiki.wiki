@@ -6,14 +6,30 @@ _Owner: Team | Last updated: 2026-02-19 | Status: Draft_
 Define authentication and account management endpoints including password change and reset flows.
 
 ## Base URL(s)
-- Dev: /api
-- Staging: TBD
-- Prod: TBD
+- Dev: https://localhost:5000
+- Prod: https://platform.arenaraid.com
 
 ## Authentication
 - JWT Bearer Token required for authenticated endpoints (e.g., Change Password).
 - Password reset endpoints do not require authentication but require valid reset token.
 
+`POST /api/oauth/token`
+
+#### Login Payload
+```
+{
+    "username":"your_username",
+    "password":"your_password"}
+```
+
+#### Successful Login
+```
+{
+    "expires_In": "2026-02-10T18:26:42.576406Z",
+    "token_Type": "bearer",
+    "access_Token": "valid_access_token"
+}
+```
 
 ## Endpoints
 ### `GET /tbd`
