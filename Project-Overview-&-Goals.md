@@ -1,4 +1,4 @@
-_Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
+_Owner: Team | Last updated: 2026-02-20 | Status: Draft_
 
 # Project Overview & Goals
 
@@ -35,9 +35,9 @@ Many classic games of the early 2000s through the mid 2010s still have loyal and
 ## Short demo checklist
 - [X] Account Registration
 - [X] Account Login
-- [ ] Join Lobby
-- [ ] Create Room
-- [ ] Text chat in Lobby or Rooms
+- [X] Join Lobby
+- [X] Create Room
+- [X] Text chat in Lobby or Rooms
 - [ ] Voice chat in Room
 - [ ] Manage friends list
 - [ ] Send direct message
