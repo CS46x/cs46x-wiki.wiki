@@ -9,7 +9,7 @@ Define authentication and account management endpoints including password change
 - Dev: https://localhost:5000
 - Prod: https://platform.arenaraid.com
 
-## Authentication
+## Authentication Endpoints
 - JWT Bearer Token required for authenticated endpoints (e.g., Change Password).
 - Password reset endpoints do not require authentication but require valid reset token.
 
@@ -19,7 +19,8 @@ Define authentication and account management endpoints including password change
 ```
 {
     "username":"your_username",
-    "password":"your_password"}
+    "password":"your_password"
+}
 ```
 
 #### Successful Login
@@ -31,15 +32,7 @@ Define authentication and account management endpoints including password change
 }
 ```
 
-## Endpoints
-### `GET /tbd`
-- Purpose: Allow authenticated users to change their password.
-- Response: 200 OK – Password successfully changed
-
-### `POST /tbd`
-- Purpose: TBD
-- Request: TBD
-- Response: TBD
+## Account Endpoints
 
 ### POST /account/change-password
 
