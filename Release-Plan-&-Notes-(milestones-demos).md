@@ -1,4 +1,4 @@
-_Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
+_Owner: Team | Last updated: 2026-02-20 | Status: Draft_
 
 # Release Plan & Notes (milestones/demos)
 
@@ -6,7 +6,7 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 
 ## Milestones
 
-### Milestone 1 — Core Platform Infrastructure & Authentication (Target: YYYY-MM-DD)
+### Milestone 1 — Core Platform Infrastructure & Authentication (Target: 2026-02-08)
 **Overall Goal**  
 Establish a functional cloud-hosted foundation that supports user accounts and secure access to the platform.
 
@@ -31,7 +31,7 @@ Establish a functional cloud-hosted foundation that supports user accounts and s
 
 ---
 
-### Milestone 2 — Game Lobby System (Target: YYYY-MM-DD)
+### Milestone 2 — Game Lobby System (Target: 2026-02-12)
 **Overall Goal**  
 Provide users with organized game-specific lobbies to communicate and prepare for matches.
 
@@ -57,7 +57,7 @@ Provide users with organized game-specific lobbies to communicate and prepare fo
 
 ---
 
-### Milestone 3 — Sub Rooms & Match Organization (Target: YYYY-MM-DD)
+### Milestone 3 — Sub Rooms & Match Organization (Target: 2026-02-19)
 **Overall Goal**  
 Enable creation of rooms and match organization within game lobbies.
 
