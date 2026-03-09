@@ -38,7 +38,8 @@ To begin using the platform:
 
 ## Creating an Account
 
-![Create Account](images/create-account.png)
+![Create Account](https://github.com/user-attachments/assets/1d9534ac-9efd-4f46-8ee2-205e55f57c0c)
+
 
 *Figure 2 — Create Account*
 
