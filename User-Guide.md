@@ -1,4 +1,4 @@
-_Owner: Team| Last updated: 2026-03-09 | Status: Draft_
+_Owner: Team | Last updated: 2026-03-09 | Status: Draft_
 
 # User Guide
 
@@ -21,7 +21,7 @@ Arena Raid is a multiplayer platform designed to help players connect, communica
 
 ## Login Page
 
-![Login Page](images/login-page.png)
+![Login Page](https://github.com/user-attachments/assets/2d767750-ffad-4dc1-b775-dd4110942398)
 
 *Figure 1 — Login Page*
 
