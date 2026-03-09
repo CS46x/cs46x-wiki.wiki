@@ -22,7 +22,6 @@ Arena Raid is a multiplayer platform designed to help players connect, communica
 ## Login Page
 
 ![Login Page](https://github.com/user-attachments/assets/2d767750-ffad-4dc1-b775-dd4110942398)
-
 *Figure 1 — Login Page*
 
 When you first open the application, you will be presented with the login screen.
@@ -39,8 +38,6 @@ To begin using the platform:
 ## Creating an Account
 
 ![Create Account](https://github.com/user-attachments/assets/1d9534ac-9efd-4f46-8ee2-205e55f57c0c)
-
-
 *Figure 2 — Create Account*
 
 To create an account, provide the following information:
