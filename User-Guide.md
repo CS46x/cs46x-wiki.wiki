@@ -55,8 +55,7 @@ This information is used for authentication and **account recovery** in the even
 
 # Navigating the Platform
 
-![Landing Page](images/landing-page.png)
-
+![Landing Page](https://github.com/user-attachments/assets/f4247614-2c74-49bc-8a67-98e4f383c442)
 *Figure 3 — Landing Page*
 
 After logging in, you will arrive at the **Overview (Home) page**, which displays available game lobbies and provides access to the platform’s core features.
