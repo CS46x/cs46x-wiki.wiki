@@ -121,8 +121,7 @@ Displays pending friend requests you have either **sent or received**.
 
 # Communication Tools
 
-![Direct Messages Page](images/direct-messages.png)
-
+![Direct Messages Page](https://github.com/user-attachments/assets/cfcf06cc-35e2-4c42-9112-42559a042ad5g)
 *Figure 4 — Direct Messages Page*
 
 The **Direct Messages page** displays:
@@ -151,8 +150,7 @@ You can also view your friend's profile by clicking the **avatar icon** next to 
 
 ## Message Notifications
 
-![DM Notification](images/dm-notification.png)
-
+![DM Notification](https://github.com/user-attachments/assets/add62896-27e4-4f5a-9c12-10d2f1689c5e)
 *Figure 6 — Direct Message Notification*
 
 If you receive a message while viewing another page:
@@ -184,8 +182,7 @@ These communication tools allow players to **coordinate gameplay and interact in
 
 # Friends & Presence
 
-![Sending a Friend Request](images/send-friend-request.png)
-
+![Sending a Friend Request](https://github.com/user-attachments/assets/646a8e71-428b-442d-8066-8c2eadaca125)
 *Figure 8 — Sending a Friend Request*
 
 Users can send friend requests through the **Friends panel**.
@@ -232,7 +229,7 @@ These settings allow users to **personalize their experience within the platform
 
 ## Account Recovery
 
-If you forget your password, you can reset it using the **Account Recovery** feature.
+If you forget your password, you can reset it using the **Account Recovery** feature (Figure 10).
 
 Steps:
 
