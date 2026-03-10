@@ -249,5 +249,6 @@ If the passcode is valid, your password will be successfully updated.
 If the passcode does **not** match, the reset request will be rejected and you must restart the recovery process.
 
 ---
+![Account Recovery Flow](https://github.com/user-attachments/assets/f5341409-0da6-4e7e-8b35-1382c172150e)
 
 *Figure 10 — Account Recovery Flow: Provide username/email → enter emailed passcode → confirm new password.*
