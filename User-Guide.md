@@ -199,8 +199,7 @@ Once accepted:
 
 ## Accepting a Friend Request
 
-![Accept Friend Request](images/accept-friend-request.png)
-
+![Accept Friend Request](https://github.com/user-attachments/assets/fc970c48-1885-4ba9-9c60-4e510f90306e)
 *Figure 9 — Accepting a Friend Request*
 
 Pending friend requests can be viewed in the **Friend Requests panel**.
@@ -250,5 +249,4 @@ If the passcode does **not** match, the reset request will be rejected and you m
 
 ---
 ![Account Recovery Flow](https://github.com/user-attachments/assets/f5341409-0da6-4e7e-8b35-1382c172150e)
-
 *Figure 10 — Account Recovery Flow: Provide username/email → enter emailed passcode → confirm new password.*
