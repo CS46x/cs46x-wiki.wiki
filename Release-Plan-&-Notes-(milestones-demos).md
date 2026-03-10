@@ -82,7 +82,7 @@ Enable creation of rooms and match organization within game lobbies.
 
 ---
 
-### Milestone 4 — Social Features (Friends & Direct Messaging) (Target: YYYY-MM-DD)
+### Milestone 4 — Social Features (Friends & Direct Messaging) (Target: 2026-03-05)
 **Overall Goal**  
 Support social interactions among players through direct messaging and friends list.
 
@@ -107,7 +107,7 @@ Support social interactions among players through direct messaging and friends l
 
 ---
 
-### Milestone 5 — Voice Chat Integration (Target: YYYY-MM-DD)
+### Milestone 5 — Voice Chat Integration (Target: 2026-03-08)
 **Overall Goal**  
 Enable real-time voice chat within sub-rooms to support in-game coordination and general communication.
 
@@ -123,7 +123,6 @@ Enable real-time voice chat within sub-rooms to support in-game coordination and
 
 **Known issues**
 - No noise suppression or audio enhancement features.
-- Cannot cross voice chat between multiple rooms.
 - No moderation or voice recording features.
 
 **Requirements and Use-Cases Satisfied**
@@ -132,7 +131,7 @@ Enable real-time voice chat within sub-rooms to support in-game coordination and
 
 ---
 
-### Milestone 6 — Final Alpha (MVP) (Target: YYYY-MM-DD)
+### Milestone 6 — Final Alpha (MVP) (Target: 2026-03-09)
 **Overall Goal**  
 Deliver a functional cloud-based Alpha version of the platform that enables players to organize and launch classic games using integrated social and communication features.
 
@@ -148,7 +147,7 @@ Deliver a functional cloud-based Alpha version of the platform that enables play
 **Known issues**
 - No automated matchmaking.
 - No persistence for conversation history or match results.
-- No account recovery or multi-factor authentication.
+- No multi-factor authentication.
 
 **Major Requirements & Use-Cases Satisfied**
 - User authentication and access to the platform.
