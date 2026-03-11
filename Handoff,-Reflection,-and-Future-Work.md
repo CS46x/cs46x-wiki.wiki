@@ -5,10 +5,13 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 > Limits of the current build, “if we had two more weeks,” and tips for the next team. Shows thoughtful reflection and sets up continuity.
 
 ## Limits of the current build
-- TBD
+- Lacks a true game manager, library, and execution model.
+- Email is sandboxed in AWS SES.
+- Lacks multi-factor authentication.
 
 ## If we had two more weeks
-- TBD
+- Clean up form masks, validation messages, and notifications.
+- Implement user experience enhancements to reduce clicks
 
 ## Tips for the next team
 - Start with: [Home](<Home>) and [Developer Setup & Project Conventions](<Developer Setup & Project Conventions>)
