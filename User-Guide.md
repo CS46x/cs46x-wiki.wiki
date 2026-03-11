@@ -163,8 +163,7 @@ Clicking the notification automatically opens the associated conversation.
 
 # Lobby and Room Communication
 
-![Lobby Text Chat](images/lobby-text-chat.png)
-
+![Lobby Text Chat](https://github.com/user-attachments/assets/f2b21e8f-1061-472a-9020-7ec4beb39893)
 *Figure 7 — Lobby with Text Chat*
 
 Arena Raid supports communication within **game lobbies and rooms**.
