@@ -209,6 +209,8 @@ Accepted users are automatically added to your **friends list**.
 ---
 
 # Personalization
+![Sending a Friend Request](https://github.com/user-attachments/assets/56a33154-3819-4a27-b7c1-8fda35c0b489)
+*Figure 10 — Sending a Friend Request*
 
 Users can customize their profile through the **Settings page**.
 
@@ -244,4 +246,4 @@ If the passcode does **not** match, the reset request will be rejected and you m
 
 ---
 ![Account Recovery Flow](https://github.com/user-attachments/assets/f5341409-0da6-4e7e-8b35-1382c172150e)
-*Figure 10 — Account Recovery Flow: Provide username/email → enter emailed passcode → confirm new password.*
+*Figure 11 — Account Recovery Flow: Provide username/email → enter emailed passcode → confirm new password.*
