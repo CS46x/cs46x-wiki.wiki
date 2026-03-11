@@ -121,7 +121,7 @@ Displays pending friend requests you have either **sent or received**.
 
 # Communication Tools
 
-![Direct Messages Page](https://github.com/user-attachments/assets/cfcf06cc-35e2-4c42-9112-42559a042ad5g)
+![Direct Messages Page](https://github.com/user-attachments/assets/b843ff74-933b-4371-b6da-5fcd04a9f1ec)
 *Figure 4 — Direct Messages Page*
 
 The **Direct Messages page** displays:
@@ -134,8 +134,7 @@ The **Direct Messages page** displays:
 
 ## Individual Direct Message View
 
-![Individual Direct Message](images/direct-message-conversation.png)
-
+![Individual Direct Message](https://github.com/user-attachments/assets/64ad4fe3-9260-4dd5-a514-f461912385bc)
 *Figure 5 — Individual Direct Message Page*
 
 To send a direct message:
