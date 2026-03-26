@@ -2,8 +2,6 @@ _Owner: Team | Last updated: 2026-02-20 | Status: Draft_
 
 # Project Overview & Goals
 
-> A one-page summary of the problem, who benefits, and what “success” looks like (a short demo checklist works well). This anchors the team and gives graders a clear lens for evaluation.
-
 ## One-page summary
 ### Problem
 Many classic games of the early 2000s through the mid 2010s still have loyal and active communities, however; official support and infrastructure for these games has ended. This has forced players to rely on fragmented and often unreliable third-party solutions to coordinate gameplay, communication, and coordination. Community Discords, makeshift lobbies, and peer-to-peer voice have become the primary tools, leading to an inconsistent and disjointed experience for all players.
@@ -38,6 +36,6 @@ Many classic games of the early 2000s through the mid 2010s still have loyal and
 - [X] Join Lobby
 - [X] Create Room
 - [X] Text chat in Lobby or Rooms
-- [ ] Voice chat in Room
-- [ ] Manage friends list
-- [ ] Send direct message
+- [X] Voice chat in Room
+- [X] Manage friends list
+- [X] Send direct message
