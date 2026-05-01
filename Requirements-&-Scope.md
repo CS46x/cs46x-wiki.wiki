@@ -61,12 +61,12 @@ _Owner: Team | Last updated: 2026-02-20 | Status: Draft_
 - Friends list management
 - Direct messaging (session-based)
 - Voice chat within sub-rooms
+- Persistent chat history
 - Cloud-hosted deployment (AWS-based infrastructure)
 
 ### Out-of-scope
 - Automated matchmaking
 - Skill-based player ranking
-- Persistent chat history
 - Persistent match history
 - Multi-factor authentication
 - Account recovery (for Alpha, if previously excluded)
