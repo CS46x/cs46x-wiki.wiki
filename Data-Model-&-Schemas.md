@@ -76,6 +76,7 @@ IsStatic     bool     if true, persisted to DB
 HasVoice     bool
 HasVideo     bool
 HasImages    bool
+GameId       int?    track's the specific game
 CreatedAt    DateTime default: UtcNow
 ```
 
