@@ -127,6 +127,20 @@ Created     DateTime default: UtcNow
 
 ---
 
+### Friendship
+> Table: `DirectMessages` - Context: `DataModelContext`
+
+Composite PK on `(FromUserId, ToUserId)`
+
+```
+FromUserId   string
+ToUserId     string
+Text         string
+SentAt       DateTime   default: UtcNow
+```
+
+---
+
 ## Redis Entities
 
 These models exist only while users are connected and are not written to MySQL.
