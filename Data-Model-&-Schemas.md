@@ -127,7 +127,7 @@ Created     DateTime default: UtcNow
 
 ---
 
-### Friendship
+### Direct Message Persistence
 > Table: `DirectMessages` - Context: `DataModelContext`
 
 Composite PK on `(FromUserId, ToUserId)`
